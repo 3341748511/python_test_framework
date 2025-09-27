@@ -1,0 +1,11 @@
+- paramKey: "user"
+  paramValue: "alice"
+  expectedHost: "httpbin.org"
+
+- paramKey: "token"
+  paramValue: "abc123"
+  expectedHost: "httpbin.org"
+
+- paramKey: "search"
+  paramValue: "automation"
+  expectedHost: "httpbin.org"
